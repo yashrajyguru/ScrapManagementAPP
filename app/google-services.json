@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776548740921",
+    "project_id": "scraphouse-5ce0d",
+    "storage_bucket": "scraphouse-5ce0d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776548740921:android:b054643c9b89924ecc42e8",
+        "android_client_info": {
+          "package_name": "com.example.scraphouse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyMockKeyPlaceholder_ForSecurityScanPurposes"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
