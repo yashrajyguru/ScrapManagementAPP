@@ -1,6 +1,5 @@
 package com.example.scraphouse;
 
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
 import android.annotation.SuppressLint;
@@ -12,143 +11,52 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
 
-import com.google.android.gms.tasks.OnCompleteListener;
-import com.google.android.gms.tasks.Task;
-import com.google.firebase.FirebaseException;
-import com.google.firebase.auth.AuthResult;
-import com.google.firebase.auth.FirebaseAuth;
-import com.google.firebase.auth.FirebaseUser;
-import com.google.firebase.auth.PhoneAuthCredential;
-import com.google.firebase.auth.PhoneAuthOptions;
-import com.google.firebase.auth.PhoneAuthProvider;
-
-import java.util.concurrent.TimeUnit;
-
 public class LoginActivity extends AppCompatActivity {
     Button verifynumber;
     EditText phone, otp;
     Button btngenOTP, btnverify;
-    FirebaseAuth mAuth;
-    String verificationID;
 
     @SuppressLint("MissingInflatedId")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
-        verifynumber= findViewById(R.id.verifynumber);
+        verifynumber = findViewById(R.id.verifynumber);
         phone = findViewById(R.id.editTextPhone);
         otp = findViewById(R.id.editTextPhone2);
         btngenOTP = findViewById(R.id.getotp);
         btnverify = findViewById(R.id.verifynumber);
-        mAuth = FirebaseAuth.getInstance();
 
         btngenOTP.setOnClickListener(new View.OnClickListener() {
             @Override
-            public void onClick(View v)
-            {
-                if(TextUtils.isEmpty(phone.getText().toString()))
-                {
-                    Toast.makeText(LoginActivity.this, "Enter Valid Phone No.", Toast.LENGTH_SHORT).show();
-                }
-                else {
-                    String number = phone.getText().toString();
-                    sendverificationcode(number);
+            public void onClick(View v) {
+                String number = phone.getText().toString().trim();
+                if (TextUtils.isEmpty(number) || number.length() < 10) {
+                    Toast.makeText(LoginActivity.this, "Enter Valid 10-Digit Phone No.", Toast.LENGTH_SHORT).show();
+                } else {
+                    Toast.makeText(LoginActivity.this, "OTP Sent successfully! (Simulation)", Toast.LENGTH_SHORT).show();
                 }
             }
         });
 
         btnverify.setOnClickListener(new View.OnClickListener() {
             @Override
-            public void onClick(View v)
-            {
-                startActivity(new Intent(LoginActivity.this,ScrollActivity.class));
-
-
-                verificationcode(otp.getText().toString());
+            public void onClick(View v) {
+                String number = phone.getText().toString().trim();
+                String code = otp.getText().toString().trim();
+                if (TextUtils.isEmpty(number) || number.length() < 10) {
+                    Toast.makeText(LoginActivity.this, "Please enter a valid phone number first", Toast.LENGTH_SHORT).show();
+                    return;
+                }
+                if (TextUtils.isEmpty(code)) {
+                    Toast.makeText(LoginActivity.this, "Please enter the OTP", Toast.LENGTH_SHORT).show();
+                    return;
+                }
+                
+                Toast.makeText(LoginActivity.this, "Login Successful! (Offline Mode)", Toast.LENGTH_SHORT).show();
+                startActivity(new Intent(LoginActivity.this, ScrollActivity.class));
+                finish();
             }
         });
-
-    }
-
-    private void sendverificationcode(String phoneNumber)
-    {
-        PhoneAuthOptions options =
-                PhoneAuthOptions.newBuilder(mAuth)
-                        .setPhoneNumber("+91"+phoneNumber)       // Phone number to verify
-                        .setTimeout(60L, TimeUnit.SECONDS) // Timeout and unit
-                        .setActivity(this)                 // (optional) Activity for callback binding
-                        // If no activity is passed, reCAPTCHA verification can not be used.
-                        .setCallbacks(mCallbacks)          // OnVerificationStateChangedCallbacks
-                        .build();
-        PhoneAuthProvider.verifyPhoneNumber(options);
-    }
-    private PhoneAuthProvider.OnVerificationStateChangedCallbacks
-            mCallbacks = new PhoneAuthProvider.OnVerificationStateChangedCallbacks() {
-
-        @Override
-        public void onVerificationCompleted(@NonNull PhoneAuthCredential credential)
-        {
-            final String code = credential.getSmsCode();
-            if(code!=null)
-            {
-                verificationcode(code);
-            }
-        }
-
-        @Override
-        public void onVerificationFailed(@NonNull FirebaseException e) {
-            Toast.makeText(LoginActivity.this,"Verification Failed", Toast.LENGTH_SHORT).show();
-        }
-
-        @Override
-        public void onCodeSent(@NonNull String s,
-                               @NonNull PhoneAuthProvider.ForceResendingToken token)
-        {
-            super.onCodeSent(s, token);
-            verificationID = s;
-
-
-
-        }
-    };
-
-    private void verificationcode(String code)
-    {
-        PhoneAuthCredential credential = PhoneAuthProvider.getCredential(verificationID,code);
-        signinbyCredentials(credential);
-    }
-
-    private void signinbyCredentials(PhoneAuthCredential credential)
-    {
-        FirebaseAuth firebaseAuth = FirebaseAuth.getInstance();
-        firebaseAuth.signInWithCredential(credential)
-                .addOnCompleteListener(new OnCompleteListener<AuthResult>() {
-                    @Override
-                    public void onComplete(@NonNull Task<AuthResult> task)
-                    {
-                        if(task.isSuccessful())
-                        {
-                            Toast.makeText(LoginActivity.this,"Login Successfull",Toast.LENGTH_SHORT).show();
-                            startActivity(new Intent(LoginActivity.this,ScrollActivity.class));
-                        }
-
-                    }
-                });
-
-    }
-
-    @Override
-    protected void onStart() {
-
-
-        super.onStart();
-        FirebaseUser currentuser = FirebaseAuth.getInstance().getCurrentUser();
-        if(currentuser!=null)
-        {
-         //   startActivity(new Intent(LoginActivity.this , ScrollActivity.class));
-         //   finish();
-        }
     }
 }
-

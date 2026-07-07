@@ -28,16 +28,12 @@ public class MainActivity3 extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main3);
 
-
-
         TextView nameTextView = findViewById(R.id.textView3);
         TextView numberTextView = findViewById(R.id.textView4);
         TextView AddressTextView = findViewById(R.id.textView5);
         TextView dateTextView = findViewById(R.id.textView6);
         TextView TimeTextView = findViewById(R.id.textView7);
-
-
-
+        Button doneButton = findViewById(R.id.button14);
 
         // Retrieve user information from the intent
         String name = getIntent().getStringExtra("name");
@@ -47,13 +43,18 @@ public class MainActivity3 extends AppCompatActivity {
         String Time = getIntent().getStringExtra("Time");
 
         // Display user information on the success page
-        nameTextView.setText(" Name: " + name);
+        nameTextView.setText("Name: " + name);
         numberTextView.setText("Number: " + number);
-        AddressTextView.setText(" Address: " + Address);
-        dateTextView.setText(" Date: " + date);
-        TimeTextView.setText(" Time: " + Time);
+        AddressTextView.setText("Address: " + Address);
+        dateTextView.setText("Date: " + date);
+        TimeTextView.setText("Time: " + Time);
 
-
-
+        doneButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(MainActivity3.this, ScrollActivity.class));
+                finish();
+            }
+        });
     }
 }

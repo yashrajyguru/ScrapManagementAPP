@@ -4,4 +4,12 @@
     <color name="white">#FFFFFFFF</color>
     <color name="colorWhite">#FFFFFF</color>
     <color name="colorblack">#000000</color>
+    <color name="colorPrimary">#4F46E5</color>
+    <color name="colorPrimaryDark">#3730A3</color>
+    <color name="colorAccent">#F97316</color>
+    <color name="neutralDark">#1E293B</color>
+    <color name="neutralLight">#F8FAFC</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="strokeColor">#CBD5E1</color>
+    <color name="errorColor">#EF4444</color>
 </resources>
