@@ -35,10 +35,13 @@
 
 This project — **Scrap House** (hosted as **ScrapManagementAPP**) — is an original, independently developed application solely conceived, designed, architected, and built by **Yash Rajyguru** ([@yashrajyguru](https://github.com/yashrajyguru)).
 
-All source code, layout files, design assets, and associated intellectual property contained within this repository are the exclusive property of the author. Unauthorized rebranding, redistribution, or commercial use of this codebase without explicit written permission from the author is strictly prohibited.
+All source code, layout files, design assets, and associated intellectual property contained within this repository are the exclusive property of the author. Unauthorized commercial use, rebranding, or public redistribution of this codebase is strictly prohibited.
 
-### License Protection
-This Software is licensed under the **Scrap House (ScrapManagementAPP) Educational Use License (EUL) v4.0**. See the [LICENSE](LICENSE) file for the full terms and legal declarations.
+### 🎓 Academic Submission & Licensing
+This Software is licensed under the **Scrap House (ScrapManagementAPP) Educational Use License (EUL) v4.0**. 
+
+*   **Academic Exception**: Students are **explicitly permitted** to privately submit, present, and demonstrate this project (including modified versions) to their professors, instructors, or examiners for coursework evaluation, project grading, and academic credit.
+*   **Terms**: The original [LICENSE](LICENSE) file must remain intact within the codebase. See the [LICENSE](LICENSE) file for the full terms and legal declarations.
 
 ---
 
