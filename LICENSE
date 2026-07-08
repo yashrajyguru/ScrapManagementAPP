@@ -1,12 +1,11 @@
 ===========================================================================
-     SCRAP HOUSE — EDUCATIONAL USE LICENSE (EUL) v4.0
+     SCRAPHOUSE3 — EDUCATIONAL USE LICENSE (EUL) v4.0
      WITH FULL INDIAN LEGAL COMPLIANCE
 ===========================================================================
 
 Copyright (c) 2026 Yash Rajyguru
-Project:   Scrap House
-GitHub:    https://github.com/yashrajyguru/ScrapHouse
-Engine:    Powered by ScrapCore Engine v0.1
+Project:   ScrapHouse3
+GitHub:    https://github.com/yashrajyguru/ScrapHouse3
 
 ALL RIGHTS RESERVED EXCEPT AS EXPRESSLY STATED BELOW.
 
@@ -15,7 +14,7 @@ PREAMBLE
 ===========================================================================
 
 This license governs the use, reproduction, modification, and distribution
-of the Scrap House software project ("the Software") created, designed,
+of the ScrapHouse3 software project ("the Software") created, designed,
 architected, and owned solely and exclusively by Yash Rajyguru
 ("the Author"). This license is drafted to promote positive, ethical, and
 educational use of the Software while protecting the Author's intellectual
@@ -54,9 +53,9 @@ SECTION 1 — INTELLECTUAL PROPERTY & COPYRIGHT DECLARATION
      under Section 2(ffc) of the Indian Copyright Act, 1957.
 
 1.2  All intellectual property rights in this Software — including but
-     not limited to source code, layout files, design assets, security
-     architecture, algorithms, documentation, and branding — are and
-     shall remain the exclusive property of Yash Rajyguru.
+     not limited to source code, layout files, design assets, user
+     interface architecture, algorithms, documentation, and branding — are
+     and shall remain the exclusive property of Yash Rajyguru.
 
 1.3  Unauthorized reproduction, distribution, sale, or modification of
      this Software constitutes copyright infringement under Section 51
@@ -153,14 +152,14 @@ royalty-free permission to:
      purposes as defined in Section 4.3, subject to the following
      mandatory conditions:
        (i)   The modified version must be clearly labelled:
-             "Modified from Scrap House — Original project by Yash Rajyguru"
+             "Modified from ScrapHouse3 — Original project by Yash Rajyguru"
        (ii)  The Author's original copyright notice must remain intact
              and visible in all modified files and versions;
        (iii) The modified version must NOT be published, distributed,
              uploaded, sold, or otherwise made publicly available without
              prior explicit written consent from the Author;
        (iv)  The modified version must not be used to cause harm,
-             borrow tools to violate privacy, or violate any applicable law.
+             breach privacy, or violate any applicable law.
 
 ===========================================================================
 SECTION 5 — RESTRICTIONS (WHAT YOU ARE NOT ALLOWED TO DO)
@@ -184,8 +183,8 @@ The following actions are strictly and absolutely prohibited:
 5.4  REVERSE ENGINEERING & DECOMPILATION: The User shall NOT reverse
      engineer, decompile, disassemble, decrypt, extract, or otherwise
      attempt to derive the source code, object code, algorithms,
-     security mechanisms, or internal logic of this Software from any
-     compiled binary, APK file, or distributed package.
+     layouts, or internal logic of this Software from any compiled binary,
+     APK file, or distributed package.
 
 5.5  UNLAWFUL USE: Using this Software for any purpose that violates
      any applicable law or regulation, including but not limited to:
@@ -198,18 +197,8 @@ The following actions are strictly and absolutely prohibited:
        — Any local, regional, state, or municipal law or ordinance
 
 5.6  CRIMINAL ACTIVITY: Using this Software for any criminal, fraudulent,
-     deceptive, or malicious activity, including but not limited to:
-       — Unauthorized interception or surveillance of communications
-         in violation of Section 66E of the IT Act, 2000;
-       — Stalking, harassment, intimidation, or exploitation of any
-         person, which may constitute offences under the Bharatiya
-         Nyaya Sanhita, 2023;
-       — Identity theft or impersonation as prohibited under
-         Section 66C of the IT Act, 2000;
-       — Cheating, fraud, or deception as defined under the
-         Bharatiya Nyaya Sanhita, 2023;
-       — Any form of cybercrime as defined under applicable Indian
-         and international cyber law.
+     deceptive, or malicious activity, including cybercrimes as defined
+     under applicable Indian and international cyber laws.
 
 5.7  UNETHICAL USE: Using this Software in any manner that is morally,
      socially, or professionally unethical, or that causes harm,
@@ -238,11 +227,10 @@ The following actions are strictly and absolutely prohibited:
 SECTION 6 — DATA PRIVACY & PERSONAL DATA DECLARATION
 ===========================================================================
 
-6.1  This Software is designed to process user input data locally on the
-     user's own device. No personal data, message content, contact
-     information, or device identifiers are transmitted to any external
-     server, cloud service, or third party by the Software without explicit
-     user action.
+6.1  This Software is designed to process and store scrap calculations,
+     quantities, and user feedback locally on the user's own device. No
+     personal data, device identifiers, or user inputs are transmitted
+     to any external server, cloud service, or third party.
 
 6.2  The Author is NOT a data fiduciary or data processor under the
      Digital Personal Data Protection Act, 2023 (DPDPA) with respect
@@ -250,8 +238,7 @@ SECTION 6 — DATA PRIVACY & PERSONAL DATA DECLARATION
 
 6.3  The User is solely responsible for ensuring that their use of this
      Software complies with the Digital Personal Data Protection Act,
-     2023, and all other applicable data privacy laws, including
-     obtaining any necessary consents before using the Software.
+     2023, and all other applicable data privacy laws.
 
 6.4  The Author bears no liability for any data privacy violation
      committed by the User in connection with their use of this Software.
@@ -263,9 +250,9 @@ SECTION 7 — ATTRIBUTION REQUIREMENTS
 In all permitted uses of this Software, the following attribution must
 be clearly, visibly, and accurately included:
 
-     "Scrap House — Original project by Yash Rajyguru
-      GitHub: https://github.com/yashrajyguru/ScrapHouse
-      Licensed under the Scrap House Educational Use License v4.0"
+     "ScrapHouse3 — Original project by Yash Rajyguru
+      GitHub: https://github.com/yashrajyguru/ScrapHouse3
+      Licensed under the ScrapHouse3 Educational Use License v4.0"
 
 Failure to include this attribution in any copy, derivative work,
 academic submission, or public reference constitutes a violation of
@@ -298,7 +285,7 @@ SECTION 9 — LIMITATION OF LIABILITY
      AUTHOR — YASH RAJYGURU — SHALL NOT BE HELD LIABLE FOR ANY:
        — Direct, indirect, incidental, special, consequential, punitive,
          or exemplary damages;
-       - Loss of data, profits, revenue, business, or goodwill;
+       — Loss of data, profits, revenue, business, or goodwill;
        — Criminal, civil, or regulatory consequences;
      arising out of or in connection with the use or misuse of this
      Software by any User or third party.
@@ -379,8 +366,7 @@ SECTION 12 — FORCE MAJEURE
         (d) Changes in applicable law or regulation that affect the
             legality or functionality of the Software;
         (e) Third-party service failures or platform changes (e.g.,
-            changes to the Android operating system, Google Play
-            policies, or GitHub platform).
+            changes to the Android operating system, policies, or GitHub).
 
 12.2  In the event of a force majeure situation, the Author's obligations
       under this Agreement shall be suspended for the duration of the
@@ -515,7 +501,7 @@ SECTION 20 — GOVERNING LAW & JURISDICTION
            validity, interpretation, performance, breach, or termination,
            shall be subject to the exclusive jurisdiction of the competent
            civil courts in India.
-       (b) The city, district, and state within India where legal
+       (b) The specific city, district, and state within India where legal
            proceedings are initiated shall be selected SOLELY AND
            EXCLUSIVELY at the option and unilateral discretion of the
            Author (Yash Rajyguru) at the time of filing the suit.
@@ -549,7 +535,6 @@ SECTION 20 — GOVERNING LAW & JURISDICTION
 ===========================================================================
 
 © 2026 Yash Rajyguru. All Rights Reserved.
-Scrap House — Connecting scrap management, educationally.
-Powered by ScrapCore Engine v0.1
+ScrapHouse3 — Calculate, collect, and recycle scrap.
 
 ===========================================================================

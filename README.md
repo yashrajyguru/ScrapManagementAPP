@@ -1,50 +1,45 @@
-# Scrap House Android Application
+# ScrapHouse3
 
-Scrap House is a basic Android application designed for scrap/waste management booking, quantity tracking, and user feedback collection. 
-
-This repository is provided solely for **academic and educational purposes**.
+An independently developed, premium Android application designed to calculate, list, and schedule pickup requests for scrap items (newspapers, cardboard boxes, vehicle scrap, notebooks, clothes, and heavy metals). Built using Java and Android ConstraintLayouts, the application features a fully responsive, device-independent design and an offline simulation flow.
 
 ---
 
-## ⚖️ License & Terms of Use
+## 🌟 Key Features
 
-This project is licensed under a custom **Educational Use License (EUL v4.0)**. All rights are reserved by the author, **Yash Rajyguru**.
-
-* **Educational Use Only**: You are permitted to view, study, and modify this codebase strictly for personal learning, coursework, or academic assignments.
-* **No Commercial Use**: Commercialization, monetization, or rebranding of this software is strictly prohibited.
-* **Liability disclaimed**: The Author bears no responsibility for any misuse or unlawful activity conducted using this software.
-
-See the full legal text in the [LICENSE](LICENSE) file.
+*   **Responsive Web-Equivalent Design**: Employs responsive card containers with width caps and centering constraints (`app:layout_constraintWidth_max` and percent scaling), ensuring UI layouts remain tight and perfectly centered on any simulator, tablet, or phone.
+*   **Decoupled Offline Flow**: Safe and completely decoupled from external cloud infrastructure (Firebase). Features a local, secure OTP simulator for mock phone number verification.
+*   **Comprehensive Category Catalog**: Interactive catalog mapping 11 categories of scrap items with descriptive icons and click-safe layouts.
+*   **Weight & Booking Processors**: Multi-step user interface facilitating approximate weight selection, location input, and request confirmation.
 
 ---
 
-## 🔒 Firebase Integration Policy
+## 🚀 Setup & Build Instructions
 
-To protect the developer's credentials and prevent API quota abuse, **no active Firebase backend services are provided with this repository**. The API configuration inside `app/google-services.json` has been replaced with a secure dummy placeholder.
-
-If you wish to run the Firebase Phone Authentication features of this application, **you must integrate your own Firebase project**:
-
-### How to Integrate Your Own Firebase:
-1. Go to the [Firebase Console](https://console.firebase.google.com/).
-2. Click **Add Project** and follow the setup instructions.
-3. Once created, click the **Android icon** to register an app:
-   * **Android Package Name**: `com.example.scraphouse` (or your modified package name).
-4. Download the `google-services.json` config file.
-5. Copy your downloaded `google-services.json` file and paste it into the `app/` directory of this project, overwriting the default placeholder.
-6. Enable **Phone Authentication** in the Firebase Console under **Authentication > Sign-in method**.
-
----
-
-## 🚀 How to Run the Project
-
-1. Install [Android Studio](https://developer.android.com/studio).
-2. Clone or download this repository.
-3. In Android Studio, go to **File > Open** and select the root directory of this project.
-4. Let Gradle sync and download dependencies.
-5. Connect an Android device or start an emulator.
-6. Click the **Run** button (green arrow) to compile and install the application.
+1.  **Clone the Repository**:
+    ```bash
+    git clone https://github.com/yashrajyguru/ScrapHouse3.git
+    ```
+2.  **Open in Android Studio**:
+    *   Launch Android Studio.
+    *   Select **File > Open** and choose the `ScrapHouse3` project directory.
+3.  **Gradle Sync & Build**:
+    *   Click **Sync Project with Gradle Files** in the toolbar.
+    *   Ensure your SDK configuration points to a local Android SDK.
+    *   Use JDK 17 (recommended) in Android Studio settings for the build compiler.
+4.  **Run on Device/Emulator**:
+    *   Click the **Run** button or press `Shift + F10` to deploy the app to your connected emulator or physical device.
 
 ---
 
-© 2026 Yash Rajyguru. All Rights Reserved.  
-*Powered by ScrapCore Engine v0.1*
+## ⚖️ Ownership & Intellectual Property
+
+This project — **ScrapHouse3** — is an original, independently developed application solely conceived, designed, architected, and built by **Yash Rajyguru** ([@yashrajyguru](https://github.com/yashrajyguru)).
+
+All source code, layout files, design assets, and associated intellectual property contained within this repository are the exclusive property of the author. Unauthorized rebranding, redistribution, or commercial use of this codebase without explicit written permission from the author is strictly prohibited.
+
+### License Protection
+This Software is licensed under the **ScrapHouse3 Educational Use License (EUL) v4.0**. See the [LICENSE](LICENSE) file for the full terms and legal declarations.
+
+---
+
+*Developed by [Yash Rajyguru](https://github.com/yashrajyguru)*
