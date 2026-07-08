@@ -1,11 +1,11 @@
 ===========================================================================
-     SCRAPHOUSE3 — EDUCATIONAL USE LICENSE (EUL) v4.0
+     SCRAPMANAGEMENTAPP — EDUCATIONAL USE LICENSE (EUL) v4.0
      WITH FULL INDIAN LEGAL COMPLIANCE
 ===========================================================================
 
 Copyright (c) 2026 Yash Rajyguru
-Project:   ScrapHouse3
-GitHub:    https://github.com/yashrajyguru/ScrapHouse3
+Project:   ScrapManagementAPP
+GitHub:    https://github.com/yashrajyguru/ScrapManagementAPP
 
 ALL RIGHTS RESERVED EXCEPT AS EXPRESSLY STATED BELOW.
 
@@ -14,7 +14,7 @@ PREAMBLE
 ===========================================================================
 
 This license governs the use, reproduction, modification, and distribution
-of the ScrapHouse3 software project ("the Software") created, designed,
+of the ScrapManagementAPP software project ("the Software") created, designed,
 architected, and owned solely and exclusively by Yash Rajyguru
 ("the Author"). This license is drafted to promote positive, ethical, and
 educational use of the Software while protecting the Author's intellectual
@@ -152,7 +152,7 @@ royalty-free permission to:
      purposes as defined in Section 4.3, subject to the following
      mandatory conditions:
        (i)   The modified version must be clearly labelled:
-             "Modified from ScrapHouse3 — Original project by Yash Rajyguru"
+             "Modified from ScrapManagementAPP — Original project by Yash Rajyguru"
        (ii)  The Author's original copyright notice must remain intact
              and visible in all modified files and versions;
        (iii) The modified version must NOT be published, distributed,
@@ -250,9 +250,9 @@ SECTION 7 — ATTRIBUTION REQUIREMENTS
 In all permitted uses of this Software, the following attribution must
 be clearly, visibly, and accurately included:
 
-     "ScrapHouse3 — Original project by Yash Rajyguru
-      GitHub: https://github.com/yashrajyguru/ScrapHouse3
-      Licensed under the ScrapHouse3 Educational Use License v4.0"
+     "ScrapManagementAPP — Original project by Yash Rajyguru
+      GitHub: https://github.com/yashrajyguru/ScrapManagementAPP
+      Licensed under the ScrapManagementAPP Educational Use License v4.0"
 
 Failure to include this attribution in any copy, derivative work,
 academic submission, or public reference constitutes a violation of
@@ -535,6 +535,6 @@ SECTION 20 — GOVERNING LAW & JURISDICTION
 ===========================================================================
 
 © 2026 Yash Rajyguru. All Rights Reserved.
-ScrapHouse3 — Calculate, collect, and recycle scrap.
+ScrapManagementAPP — Calculate, collect, and recycle scrap.
 
 ===========================================================================

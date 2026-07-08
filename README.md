@@ -1,4 +1,4 @@
-# ScrapHouse3
+# ScrapManagementAPP
 
 An independently developed, premium Android application designed to calculate, list, and schedule pickup requests for scrap items (newspapers, cardboard boxes, vehicle scrap, notebooks, clothes, and heavy metals). Built using Java and Android ConstraintLayouts, the application features a fully responsive, device-independent design and an offline simulation flow.
 
@@ -17,11 +17,11 @@ An independently developed, premium Android application designed to calculate, l
 
 1.  **Clone the Repository**:
     ```bash
-    git clone https://github.com/yashrajyguru/ScrapHouse3.git
+    git clone https://github.com/yashrajyguru/ScrapManagementAPP.git
     ```
 2.  **Open in Android Studio**:
     *   Launch Android Studio.
-    *   Select **File > Open** and choose the `ScrapHouse3` project directory.
+    *   Select **File > Open** and choose the `ScrapManagementAPP` project directory.
 3.  **Gradle Sync & Build**:
     *   Click **Sync Project with Gradle Files** in the toolbar.
     *   Ensure your SDK configuration points to a local Android SDK.
@@ -33,12 +33,12 @@ An independently developed, premium Android application designed to calculate, l
 
 ## ⚖️ Ownership & Intellectual Property
 
-This project — **ScrapHouse3** — is an original, independently developed application solely conceived, designed, architected, and built by **Yash Rajyguru** ([@yashrajyguru](https://github.com/yashrajyguru)).
+This project — **ScrapManagementAPP** — is an original, independently developed application solely conceived, designed, architected, and built by **Yash Rajyguru** ([@yashrajyguru](https://github.com/yashrajyguru)).
 
 All source code, layout files, design assets, and associated intellectual property contained within this repository are the exclusive property of the author. Unauthorized rebranding, redistribution, or commercial use of this codebase without explicit written permission from the author is strictly prohibited.
 
 ### License Protection
-This Software is licensed under the **ScrapHouse3 Educational Use License (EUL) v4.0**. See the [LICENSE](LICENSE) file for the full terms and legal declarations.
+This Software is licensed under the **ScrapManagementAPP Educational Use License (EUL) v4.0**. See the [LICENSE](LICENSE) file for the full terms and legal declarations.
 
 ---
 
