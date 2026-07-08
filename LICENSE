@@ -140,7 +140,10 @@ royalty-free permission to:
        (c) Citing it as a technical or conceptual reference in academic
            papers, research publications, or educational documentation;
        (d) Individual self-learning, skill development, and study of
-           Android development concepts demonstrated in the Software.
+           Android development concepts demonstrated in the Software;
+       (e) Submitting and presenting the Software (including academic modifications)
+           privately to professors, instructors, or examiners for project grading,
+           coursework evaluation, and academic credit.
 
      "Academic or Educational Purpose" shall NOT include use by:
        — Commercial entities, regardless of internal training context;
@@ -173,7 +176,9 @@ The following actions are strictly and absolutely prohibited:
 
 5.2  REBRANDING & MISATTRIBUTION: Removing, altering, or obscuring the
      Author's name, copyright notice, or project identity and presenting
-     the Software as your own original creation.
+     the Software as your own original creation (except for the private
+     academic submission and grading presentation permitted under Section 4.3(e),
+     provided the original LICENSE file remains intact within the codebase).
 
 5.3  UNAUTHORIZED REDISTRIBUTION: Publicly distributing, uploading,
      or publishing modified versions of this Software on any platform,
