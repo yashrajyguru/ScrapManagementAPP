@@ -42,7 +42,7 @@
                     android:orientation="vertical"
                     android:padding="24dp">
 
-                    <!-- Logo with Name (Second photo: headerscrap) -->
+                    <!-- Logo with Name (Second photo: scrapheader) -->
                     <ImageView
                         android:id="@+id/imageView3"
                         android:layout_width="match_parent"
@@ -50,7 +50,7 @@
                         android:layout_marginBottom="24dp"
                         android:adjustViewBounds="true"
                         android:contentDescription="App Logo"
-                        app:srcCompat="@drawable/headerscrap" />
+                        app:srcCompat="@drawable/scrapheader" />
 
                     <TextView
                         android:id="@+id/textView"
