@@ -35,560 +35,571 @@
                 android:layout_height="45dp"
                 android:layout_centerInParent="true"
                 android:contentDescription="Scrap Header"
-                android:src="@drawable/scrapheader" />
+                android:src="@drawable/headerscrap" />
         </RelativeLayout>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Select Scrap Category"
-            android:textColor="@color/neutralDark"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:paddingHorizontal="20dp"
-            android:paddingTop="16dp"
-            android:paddingBottom="4dp" />
 
         <ScrollView
             android:layout_width="match_parent"
             android:layout_height="0dp"
-            android:layout_weight="1">
+            android:layout_weight="1"
+            android:fillViewport="true">
 
-            <LinearLayout
+            <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="8dp">
+                android:paddingVertical="12dp">
 
-                <!-- Card 1: Carton Box -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
+                <!-- Responsive Card Column (Works like a web container with max-width) -->
+                <LinearLayout
+                    android:id="@+id/cardColumn"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                    android:orientation="vertical"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintWidth_max="520dp"
+                    app:layout_constraintWidth_percent="0.94">
 
-                    <LinearLayout
+                    <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:text="Select Scrap Category"
+                        android:textColor="@color/neutralDark"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginBottom="8dp" />
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/cartonbox" />
-
-                        <RelativeLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:padding="16dp">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Cardboard Boxes"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
-
-                            <Button
-                                android:id="@+id/button"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
-
-                <!-- Card 2: Newspaper -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
-
-                    <LinearLayout
+                    <!-- Card 1: Carton Box -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/newspaper" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/cartonbox" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Newspaper Bundle"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button2"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Cardboard Boxes"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 3: Magazines -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 2: Newspaper -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/magazines" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/newspaper" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Magazines &amp; Books"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button3"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Newspaper Bundle"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 4: Cotton -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button2"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 3: Magazines -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/cotton" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/magazines" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Raw Cotton"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button4"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Magazines &amp; Books"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 5: Cotton Clothes -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button3"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 4: Cotton -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/cottoncloths" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/cotton" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Cotton Clothes"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button5"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Raw Cotton"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 6: Notebooks -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button4"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 5: Cotton Clothes -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/notebooks" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/cottoncloths" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Notebooks &amp; Studies"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button6"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Cotton Clothes"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 7: Mix Plastic -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button5"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 6: Notebooks -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/mixplastic" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/notebooks" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Mixed Plastic"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button7"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Notebooks &amp; Studies"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 8: Office Paper -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button6"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 7: Mix Plastic -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/officepaper" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/mixplastic" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Office Document Paper"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button8"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Mixed Plastic"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 9: Vehicle Scrap -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button7"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 8: Office Paper -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/vehicalscrap" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/officepaper" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Automotive &amp; Vehicle"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button9"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Office Document Paper"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 10: Heavy Iron -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button8"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 9: Vehicle Scrap -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/heavyiron" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/vehicalscrap" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Heavy Iron &amp; Metal"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button10"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Automotive &amp; Vehicle"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
 
-                <!-- Card 11: Stainless Steel -->
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_margin="12dp"
-                    app:cardCornerRadius="16dp"
-                    app:cardElevation="3dp">
+                                <Button
+                                    android:id="@+id/button9"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
 
-                    <LinearLayout
+                    <!-- Card 10: Heavy Iron -->
+                    <androidx.cardview.widget.CardView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
 
-                        <ImageView
-                            android:layout_width="match_parent"
-                            android:layout_height="180dp"
-                            android:scaleType="centerCrop"
-                            android:src="@drawable/stainlesssteel" />
-
-                        <RelativeLayout
+                        <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:padding="16dp">
+                            android:orientation="vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/heavyiron" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentStart="true"
-                                android:layout_centerVertical="true"
-                                android:text="Stainless Steel"
-                                android:textColor="@color/neutralDark"
-                                android:textSize="18sp"
-                                android:textStyle="bold" />
+                                android:padding="16dp">
 
-                            <Button
-                                android:id="@+id/button11"
-                                android:layout_width="wrap_content"
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Heavy Iron &amp; Metal"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
+
+                                <Button
+                                    android:id="@+id/button10"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Card 11: Stainless Steel -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="3dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="180dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/stainlesssteel" />
+
+                            <RelativeLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:layout_alignParentEnd="true"
-                                android:layout_centerVertical="true"
-                                android:background="@drawable/btn_primary_rounded"
-                                app:backgroundTint="@color/colorPrimary"
-                                android:text="Continue"
-                                android:textColor="@color/white" />
-                        </RelativeLayout>
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
+                                android:padding="16dp">
 
-            </LinearLayout>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentStart="true"
+                                    android:layout_centerVertical="true"
+                                    android:text="Stainless Steel"
+                                    android:textColor="@color/neutralDark"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold" />
+
+                                <Button
+                                    android:id="@+id/button11"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_parentEnd="true"
+                                    android:layout_centerVertical="true"
+                                    android:background="@drawable/btn_primary_rounded"
+                                    app:backgroundTint="@color/colorPrimary"
+                                    android:text="Continue"
+                                    android:textColor="@color/white" />
+                            </RelativeLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
         </ScrollView>
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
