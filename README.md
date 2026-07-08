@@ -1,6 +1,6 @@
-# ScrapManagementAPP
+# Scrap House (ScrapManagementAPP)
 
-An independently developed, premium Android application designed to calculate, list, and schedule pickup requests for scrap items (newspapers, cardboard boxes, vehicle scrap, notebooks, clothes, and heavy metals). Built using Java and Android ConstraintLayouts, the application features a fully responsive, device-independent design and an offline simulation flow.
+**Scrap House** is an independently developed, premium Android application designed to calculate, list, and schedule pickup requests for scrap items (newspapers, cardboard boxes, vehicle scrap, notebooks, clothes, and heavy metals). Built using Java and Android ConstraintLayouts, the application features a fully responsive, device-independent design and an offline simulation flow.
 
 ---
 
@@ -33,12 +33,12 @@ An independently developed, premium Android application designed to calculate, l
 
 ## ⚖️ Ownership & Intellectual Property
 
-This project — **ScrapManagementAPP** — is an original, independently developed application solely conceived, designed, architected, and built by **Yash Rajyguru** ([@yashrajyguru](https://github.com/yashrajyguru)).
+This project — **Scrap House** (hosted as **ScrapManagementAPP**) — is an original, independently developed application solely conceived, designed, architected, and built by **Yash Rajyguru** ([@yashrajyguru](https://github.com/yashrajyguru)).
 
 All source code, layout files, design assets, and associated intellectual property contained within this repository are the exclusive property of the author. Unauthorized rebranding, redistribution, or commercial use of this codebase without explicit written permission from the author is strictly prohibited.
 
 ### License Protection
-This Software is licensed under the **ScrapManagementAPP Educational Use License (EUL) v4.0**. See the [LICENSE](LICENSE) file for the full terms and legal declarations.
+This Software is licensed under the **Scrap House (ScrapManagementAPP) Educational Use License (EUL) v4.0**. See the [LICENSE](LICENSE) file for the full terms and legal declarations.
 
 ---
 
